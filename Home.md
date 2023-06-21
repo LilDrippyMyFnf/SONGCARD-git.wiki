@@ -1,0 +1,1 @@
+So you want to learn alot more about this simple script? well heres a API of it
